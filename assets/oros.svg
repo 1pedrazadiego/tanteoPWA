@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Oros">
+  <circle cx="32" cy="32" r="27" fill="#f2b84b" stroke="#9a6811" stroke-width="3"/>
+  <circle cx="32" cy="32" r="19" fill="#fff8e8" stroke="#9a6811" stroke-width="2"/>
+  <path d="M32 18l5 9 10 5-10 5-5 9-5-9-10-5 10-5z" fill="#f2b84b"/>
+  <circle cx="32" cy="32" r="7" fill="#b97a13"/>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Copas">
+  <path d="M12 8h40l-4 20c-2 9-8 14-14 16v8l11 4v4H19v-4l11-4v-8c-7-2-12-7-14-16z" fill="#e8a936" stroke="#8e5f10" stroke-width="2.5"/>
+  <path d="M17 15h30l-3 12c-2 7-6 11-12 12-6-1-10-5-12-12z" fill="#fff8e8" stroke="#8e5f10" stroke-width="2"/>
+  <path d="M22 20h20l-2 7c-2 5-5 8-8 8s-6-3-8-8z" fill="#c85c3b"/>
+</svg>

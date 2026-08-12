@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" role="img" aria-label="Tanteo">
+  <rect width="108" height="108" rx="28" fill="#f2b84b"/>
+  <rect x="18" y="20" width="58" height="62" rx="10" fill="#fffdf7" transform="rotate(-5 47 51)"/>
+  <rect x="31" y="28" width="58" height="62" rx="10" fill="#f2b84b" stroke="#0a3d31" stroke-width="4"/>
+  <rect x="39" y="36" width="42" height="46" rx="5" fill="#fffdf7"/>
+  <path d="M46 43h29v7H64v25h-7V50H46z" fill="#147052"/>
+  <path d="M25 30l8 8-8 8-8-8zm0 25c-9-9-15 6 0 16 15-10 9-25 0-16z" fill="#c85c3b"/>
+</svg>
